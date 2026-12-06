@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Ithaca Community Bridge Design
-permalink: /projects/ithaca-community-bridge-design/
 featured: false
 ---
 # Ithaca Community Bridge Design
