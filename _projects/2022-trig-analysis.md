@@ -3,6 +3,7 @@ layout: default
 title: Ithaca Community Bridge Design
 featured: false
 ---
+# Ithaca Community Bridge Design
 ![3D view of my Warren truss bridge]({{ '/assets/bridge.jpg' | relative_url }})
 
 ## The problem
